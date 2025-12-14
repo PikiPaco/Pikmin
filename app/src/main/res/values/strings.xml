@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PikminApp</string>
+    <string name="lista" translatable="false">Pikmin</string>
+    <string name="detalle" translatable="false">Detalle Pikmin</string>
+    <string name="pikmin" translatable="false">Pikmin Rojo</string>
+    <string name="detalle_descripcion" translatable="false">Descripción</string>
+</resources>

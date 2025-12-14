@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Pikmin Rojo",
+    "description": "Resistentes al calor extremo",
+    "color": "Rojo"
+  },
+  {
+    "name": "Pikmin Amarillo",
+    "description": "Cavar con rapidez, alcanzan grandes alturas al ser lanzados y conducen la electricidad",
+    "color": "Amarillo"
+  },
+  {
+    "name": "Pikmin Azul",
+    "description": "Pueden respirar bajo el agua",
+    "color": "Azul"
+  },
+  {
+    "name": "Pikmin Blanco",
+    "description": "Segregan un potente veneno",
+    "color": "Blanco"
+  },
+  {
+    "name": "Pikmin Morado",
+    "description": "Son más fuertes y grandes que el resto de su especie",
+    "color": "Morado"
+  },
+  {
+    "name": "Pikmin Rock",
+    "description": "Pikmin parasitario llamado Ermikmin que toma como huésped una piedra",
+    "color": "Negro"
+  },
+  {
+    "name": "Pikmin Alado",
+    "description": "Se desplazan ágilmente por los aires con sus alas",
+    "color": "Rosa"
+  },
+  {
+    "name": "Pikmin Gélido",
+    "description": "Generan constantemente hielo nuevo de la humedad del ambiente.",
+    "color": "Celeste"
+  },
+  {
+    "name": "Pikmin Luminoso",
+    "description": "Brotan de lumilomas que solo se encuentran en la noche y en regiones subterráneas",
+    "color": "Verde"
+  }
+]
